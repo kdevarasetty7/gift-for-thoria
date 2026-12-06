@@ -14,9 +14,9 @@ Hey Thoria! This is a little gift for you. Here's how to open it.
 8. **Take a breath.** Click **Breathe with the cats** and follow the circle: in when it grows, out when it shrinks. It lasts five breaths.
 9. **Stay as long as you like.** Nothing needs you here. Close the tab whenever you're ready.
 
-## Troubleshooting
+## Troubleshooting (hopefully dis does not happen!)
 
 - **No sound?** Check that your volume is up and the sound buttons are switched on (filled in pink). If it's still silent, refresh the page and click the present again.
 - **Page looks broken?** Try a different browser, such as Chrome, Edge, Firefox or Safari.
 
-*Made with love for an admin who works too hard. From **your name***
+*Made with love for an admin who works too hard. From **kdevarasetty7 a.k.a linga676767***
