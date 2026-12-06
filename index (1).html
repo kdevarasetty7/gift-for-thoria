@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A cozy corner for Thoria</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="intro">
+      <h1>A cozy corner for Thoria</h1>
+      <p>Headphones on, if you can. Open it.</p>
+      <button id="gift" class="gift" aria-label="Open the gift">
+        <span class="lid"></span>
+        <span class="box"></span>
+      </button>
+    </section>
+
+    <section id="stage" hidden>
+      <h2>Thoria's Cat Café</h2>
+      <p class="hint">It's raining outside. Pet a cat. Nothing else needs you for a minute.</p>
+      <canvas id="scene" width="800" height="450" aria-label="A cozy café at night with four sleepy cats, rain on the window and steam from a mug"></canvas>
+
+      <p id="whisper" class="whisper">Your work keeps ArchMC running.</p>
+
+      <div class="controls" role="group" aria-label="Sounds">
+        <button class="chip" id="t-rain" aria-pressed="true">Rain</button>
+        <button class="chip" id="t-music" aria-pressed="true">Lullaby</button>
+        <button class="chip" id="t-purr" aria-pressed="true">Purring</button>
+        <label class="vol">Volume <input id="vol" type="range" min="0" max="100" value="60"></label>
+      </div>
+      <p class="pets">Pets given: <strong id="pets">0</strong></p>
+
+      <button id="breathe" class="soft">Breathe with the cats</button>
+      <div id="breath" class="breath" hidden>
+        <div class="orb"></div>
+        <p id="breathText">Breathe in</p>
+      </div>
+
+      <article class="note">
+        <p>Hey Thoria,</p>
+        <p>You work hard keeping ArchMC running, so here's a quiet corner to rest in for a few minutes. The cats don't need anything from you.</p>
+        <p>From <strong>your name</strong></p>
+      </article>
+    </section>
+  </main>
+  <script src="dist/main.js" defer></script>
+</body>
+</html>
