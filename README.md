@@ -4,7 +4,7 @@ Hey Thoria! This is a little gift for you. Here's how to open it.
 
 ## Steps
 
-1. **Open the link:** https://YOUR-USERNAME.github.io/gift-for-thoria/
+1. **Open the link:** https://kdevarasetty7.github.io/gift-for-thoria/
 2. **Put your headphones on** if you can. There's sound, and it's best with headphones.
 3. **Click the wrapped present.** The lid pops off and the café appears.
 4. **Look around.** It's a rainy night, the lamps are glowing, and there's steam coming off a mug.
