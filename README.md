@@ -19,4 +19,4 @@ A little chill game, made just for you, Thoria.
 - **No sound?** Turn your volume up and make sure the sound buttons are pink. If it's still silent, refresh and click "Open the café" again.
 - **Page looks broken?** Try Chrome, Edge, Firefox or Safari.
 
-*Made with love for an admin who works too hard. From **your name***
+*Made with love for an admin who works too hard. From **linga676767 <3***
